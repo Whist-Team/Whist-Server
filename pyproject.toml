@@ -35,7 +35,7 @@ include = [
 fastapi = { version = "^0.165", extras = ["standard"] }
 pymongo = "^4.20"
 PyJWT = "^2.15"
-bcrypt = "^5.0"
+bcrypt = "^5.1"
 whist-core = "^0.9"
 
 [tool.poetry.group.dev.dependencies]

@@ -27,7 +27,7 @@ class ChannelService:
         :param channel: the side-channel wrapper
         :return: None
         """
-        if room_id in cls._channels.keys():
+        if room_id in cls._channels:
             raise ChannelAlreadyExistsError()
         cls._channels.update({room_id: channel})
 
@@ -48,7 +48,7 @@ class ChannelService:
         :param room_id: ID of the room the side-channel is associated with
         :return: None
         """
-        if room_id not in cls._channels.keys():
+        if room_id not in cls._channels:
             raise ChannelNotFoundError()
         cls._channels.pop(room_id)
 
@@ -60,6 +60,6 @@ class ChannelService:
         :param event: the wrapped information of what to broadcast
         :return: None
         """
-        if room_id not in cls._channels.keys():
+        if room_id not in cls._channels:
             raise ChannelNotFoundError()
         await cls._channels.get(room_id).notify(event)

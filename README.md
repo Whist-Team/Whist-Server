@@ -4,7 +4,7 @@
 ![PyPI - Python Version](https://img.shields.io/pypi/pyversions/whist-server)
 ![PyPI - Wheel](https://img.shields.io/pypi/wheel/whist-server)
 ![GitHub repo size](https://img.shields.io/github/repo-size/whist-team/whist-server)
-![Lines of code](https://img.shields.io/tokei/lines/github/whist-team/whist-server)
+[![Python CI](https://github.com/Whist-Team/Whist-Server/actions/workflows/python-ci.yml/badge.svg)](https://github.com/Whist-Team/Whist-Server/actions/workflows/python-ci.yml)
 ![PyPI - Downloads](https://img.shields.io/pypi/dm/whist-server)
 ![PyPI - License](https://img.shields.io/pypi/l/whist-server)
 
